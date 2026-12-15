@@ -1,3 +1,4 @@
+
 #include <Wire.h>
 #include <Adafruit_MCP4725.h>
 #include <math.h>
@@ -155,7 +156,7 @@ void loop() {
 
     // Digital low-pass filter
     filteredValue +=
-        alpha * (waveValue - filteredValue);
+        filteredAlpha * (waveValue - filteredValue);
 
     waveValue = filteredValue;
 
